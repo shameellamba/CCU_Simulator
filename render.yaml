@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: ccu-simulator-isccm
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: HOST
+        value: 0.0.0.0
+      - key: DAILY_IP_LIMIT
+        value: "120"
+      - key: DAILY_GLOBAL_LIMIT
+        value: "1500"
+      - key: RATE_LIMIT_MAX_REQUESTS
+        value: "20"

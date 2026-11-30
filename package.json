@@ -1,0 +1,14 @@
+{
+  "name": "ccu-simulator-isccm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CCU Simulator (ISCCM Edition) with locked-down Gemini proxy and multi-player quota protection",
+  "type": "module",
+  "main": "server.mjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
